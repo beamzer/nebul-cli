@@ -1,6 +1,6 @@
 # nebul-cli
 
-A minimal command-line client for the [Nebul](https://nebul.io) inference API.
+A minimal command-line client for the [Nebul](https://nebul.com) inference API.
 Send single prompts, pipe in text, attach files, or start an interactive
 multi-turn chat session — all from your terminal.
 
